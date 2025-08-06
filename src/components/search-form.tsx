@@ -1,7 +1,8 @@
 'use client';
 
 import { useEffect } from 'react';
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState } from 'react';
+import { useFormStatus } from 'react-dom';
 import { Search, Loader2 } from 'lucide-react';
 import { useToast } from '@/hooks/use-toast';
 import { findRestaurantsAction, type SearchFormState } from '@/app/actions';
@@ -31,7 +32,7 @@ function SubmitButton() {
 
 export default function SearchForm() {
   const initialState: SearchFormState = { recommendations: null };
-  const [state, formAction] = useFormState(findRestaurantsAction, initialState);
+  const [state, formAction] = useActionState(findRestaurantsAction, initialState);
   const { toast } = useToast();
 
   useEffect(() => {

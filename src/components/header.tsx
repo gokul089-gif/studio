@@ -16,7 +16,15 @@ export default function Header() {
         </Link>
         <div className="flex flex-1 items-center justify-end space-x-4">
           <nav className="flex items-center space-x-1">
-            {/* Future nav links can go here */}
+            <Button variant="link" asChild>
+              <Link href="/#categories">Categories</Link>
+            </Button>
+            <Button variant="link" asChild>
+              <Link href="/#trending">Trending</Link>
+            </Button>
+            <Button variant="link" asChild>
+              <Link href="/offers">Offers</Link>
+            </Button>
           </nav>
         </div>
       </div>
